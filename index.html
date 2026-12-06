@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laboratoire Globoot international — Nettoyage et Prise en Charge des Billets de Banque</title>
+  <meta name="description" content="Laboratoire Globoot international : service professionnel et confidentiel de nettoyage, vente des produits monétaires, évaluation et prise en charge des billets de banque maculés et carbonisés. Contact direct sur WhatsApp." />
+  <link rel="canonical" href="https://laboratoire-globoot-international.com/" />
+
+  <!-- Open Graph (aperçu WhatsApp / Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="Laboratoire Globoot international" />
+  <meta property="og:url" content="https://laboratoire-globoot-international.com/" />
+  <meta property="og:title" content="Laboratoire Globoot international — Nettoyer • Restaurer • Sécuriser" />
+  <meta property="og:description" content="Solution fiable et professionnelle pour vos billets maculés et carbonisés. Prise en charge confidentielle et contact direct sur WhatsApp." />
+  <meta property="og:image" content="https://laboratoire-globoot-international.com/assets/images/hero-billets.jpg" />
+
+  <!-- Données structurées JSON-LD pour Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Laboratoire Globoot international",
+    "description": "Nettoyage, vente des produits monétaires et prise en charge confidentielle de billets de banque maculés et carbonisés.",
+    "url": "https://laboratoire-globoot-international.com/",
+    "sameAs": [
+      "https://facebook.com/",
+      "https://youtube.com/"
+    ]
+  }
+  </script>
+
+  <!-- Tailwind CSS v4 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- Google Fonts : Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style type="text/tailwindcss">
+    @theme {
+      --color-navy-950: #051329;
+      --color-navy-900: #081D3D;
+      --color-navy-800: #0D2B59;
+      --color-gold-400: #FAD04B;
+      --color-gold-500: #F4C025;
+      --color-gold-600: #D9A40E;
+      --font-display: 'Plus Jakarta Sans', sans-serif;
+      --font-sans: 'Inter', sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: #F4F7FB;
+      color: #081D3D;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: var(--font-display);
+    }
+
+    .hero-bg {
+      background: radial-gradient(circle at 20% 30%, #123973 0%, #081D3D 55%, #041024 100%);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-navy-950">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-navy-950/95 backdrop-blur-md border-b border-white/10 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <!-- Marque -->
+      <a href="#accueil" class="flex items-center gap-3 group min-w-0">
+        <div class="w-11 h-11 shrink-0 rounded-lg bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-500 group-hover:scale-105 transition">
+          <i class="fa-solid fa-landmark text-2xl"></i>
+        </div>
+        <div class="truncate">
+          <div class="font-display font-extrabold text-base sm:text-lg tracking-tight leading-tight truncate">
+            Laboratoire <span class="text-gold-500">Globoot</span> <span class="font-semibold text-slate-200">international</span>
+          </div>
+          <p class="text-[11px] text-slate-300 tracking-wider mt-0.5">Nettoyer • Restaurer • Sécuriser</p>
+        </div>
+      </a>
+
+      <!-- Navigation Desktop -->
+      <nav class="hidden lg:flex items-center gap-1 border-l border-white/15 pl-6 shrink-0">
+        <a href="./index.html" class="px-3.5 py-2 rounded-lg text-sm font-semibold bg-gold-500 text-navy-950 transition">Accueil</a>
+        <a href="./apropos.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">À propos</a>
+        <a href="./service.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Nos services</a>
+        <a href="#galerie" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Galerie</a>
+        <a href="#faq" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">FAQ</a>
+        <a href="#contact" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Contact</a>
+      </nav>
+
+      <!-- Réseaux sociaux Desktop -->
+      <div class="hidden md:flex items-center gap-2.5 shrink-0">
+        <a href="#" data-social="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp Laboratoire Globoot international"
+           class="w-9 h-9 rounded-full bg-[#25D366] hover:brightness-110 flex items-center justify-center text-white shadow-md transition">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+        </a>
+        <a href="#" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook Laboratoire Globoot international"
+           class="w-9 h-9 rounded-full bg-[#1877F2] hover:brightness-110 flex items-center justify-center text-white shadow-md transition">
+          <i class="fa-brands fa-facebook-f text-base"></i>
+        </a>
+        <a href="#" data-social="youtube" target="_blank" rel="noopener" aria-label="YouTube Laboratoire Globoot international"
+           class="w-9 h-9 rounded-full bg-[#FF0000] hover:brightness-110 flex items-center justify-center text-white shadow-md transition">
+          <i class="fa-brands fa-youtube text-base"></i>
+        </a>
+      </div>
+
+      <!-- Bouton Menu Mobile -->
+      <button id="mobile-menu-btn" aria-label="Ouvrir le menu" class="lg:hidden p-2 rounded-lg text-white hover:bg-white/10 transition shrink-0">
+        <i class="fa-solid fa-bars text-2xl"></i>
+      </button>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-t border-white/10 px-4 pt-3 pb-6 space-y-2">
+      <a href="./index.html" class="mobile-link block px-4 py-2.5 rounded-lg bg-gold-500 text-navy-950 font-semibold">Accueil</a>
+      <a href="./apropos.html" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">À propos</a>
+      <a href="./services.html" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Nos services</a>
+      <a href="#galerie" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Galerie</a>
+      <a href="#faq" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">FAQ</a>
+      <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Contact</a>
+      <div class="flex items-center gap-4 pt-3 px-4 border-t border-white/10">
+        <a href="#" data-social="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-[#25D366] flex items-center justify-center text-white"><i class="fa-brands fa-whatsapp text-xl"></i></a>
+        <a href="#" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook" class="w-10 h-10 rounded-full bg-[#1877F2] flex items-center justify-center text-white"><i class="fa-brands fa-facebook-f text-lg"></i></a>
+        <a href="#" data-social="youtube" target="_blank" rel="noopener" aria-label="YouTube" class="w-10 h-10 rounded-full bg-[#FF0000] flex items-center justify-center text-white"><i class="fa-brands fa-youtube text-lg"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="accueil" class="relative hero-bg text-white overflow-hidden min-h-[540px] lg:min-h-[580px] flex items-center">
+    <!-- Image des billets en arrière-plan sur mobile -->
+    <div class="absolute inset-0 z-0 lg:hidden">
+      <img id="hero-bg-image"
+           src="./assets/images/billets.webp"
+           alt="Billets de banque traités par Laboratoire Globoot international"
+           class="w-full h-full object-cover object-center opacity-95 transition-opacity duration-500" />
+      <!-- Voile sombre dégradé pour garantir la lisibilité du texte en avant-plan -->
+      <div class="absolute inset-0 bg-gradient-to-b from-navy-950/85 via-navy-950/75 to-navy-950/95"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20 relative z-10 w-full">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+
+        <!-- Texte et boutons en avant-plan -->
+        <div class="lg:col-span-6 space-y-6 text-center lg:text-left relative z-20">
+          <h1 id="hero-title" class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[42px] leading-[1.15] tracking-tight drop-shadow">
+            Nettoyage, vente des produits monétaires et Prise en Charge des <span class="text-gold-500">Billets de Banque maculés et carbonisés</span>
+          </h1>
+          <p id="hero-subtitle" class="text-slate-100 lg:text-slate-200 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
+            Laboratoire Globoot international vous accompagne avec une solution fiable, professionnelle et confidentielle pour vos billets maculés et carbonisés.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <button onclick="openWhatsappModal()"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-500 hover:to-gold-600 text-navy-950 font-display font-bold text-base shadow-lg shadow-gold-500/25 cursor-pointer transition transform hover:-translate-y-0.5">
+              <i class="fa-solid fa-paper-plane"></i>
+              Faire une demande
+            </button>
+
+            <a href="#services"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-navy-950/60 lg:bg-transparent border border-gold-500/80 hover:bg-gold-500/15 text-white font-medium text-base transition">
+              <span class="w-6 h-6 rounded-full border border-gold-500 flex items-center justify-center text-gold-500 text-xs">
+                <i class="fa-solid fa-play ml-0.5"></i>
+              </span>
+              En savoir plus
+            </a>
+          </div>
+        </div>
+
+        <!-- Visuel Desktop uniquement (déjà affiché en arrière-plan sur mobile) -->
+        <div class="hidden lg:block lg:col-span-6 relative">
+          <div class="relative mx-auto max-w-none">
+            <div class="absolute -inset-1.5 rounded-l-full bg-gradient-to-tr from-gold-600 via-gold-400 to-transparent opacity-90 blur-[1px]"></div>
+            <div class="relative rounded-l-full overflow-hidden border-4 border-gold-500/80 shadow-2xl aspect-[16/10] bg-navy-900">
+              <img id="hero-image"
+                   src="https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&w=1000&q=80"
+                   alt="Manipulation sécurisée de billets de banque par Laboratoire Globoot international"
+                   class="w-full h-full object-cover transition-opacity duration-500" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="flex items-center justify-center gap-2.5 mt-10 relative z-20">
+        <button onclick="setHeroSlide(0)" class="hero-dot w-6 h-3 rounded-full bg-gold-500 transition-all cursor-pointer" aria-label="Diapositive 1"></button>
+        <button onclick="setHeroSlide(1)" class="hero-dot w-3 h-3 rounded-full bg-white/40 hover:bg-white/70 transition-all cursor-pointer" aria-label="Diapositive 2"></button>
+        <button onclick="setHeroSlide(2)" class="hero-dot w-3 h-3 rounded-full bg-white/40 hover:bg-white/70 transition-all cursor-pointer" aria-label="Diapositive 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NOS SERVICES ==================== -->
+  <section id="services" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-center gap-4 mb-10">
+      <span class="h-[2px] w-16 sm:w-28 bg-gradient-to-r from-transparent to-gold-500"></span>
+      <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 text-center">Nos Services</h2>
+      <span class="h-[2px] w-16 sm:w-28 bg-gradient-to-l from-transparent to-gold-500"></span>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm border border-slate-200/80 hover:shadow-md hover:border-gold-500/50 transition group">
+        <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-blue-50 text-[#0A4DA2] flex items-center justify-center group-hover:scale-110 transition">
+          <i class="fa-solid fa-droplet text-3xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-lg text-navy-900 mb-1.5">Nettoyage Professionnel</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Redonnez de la propreté à vos billets.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm border border-slate-200/80 hover:shadow-md hover:border-gold-500/50 transition group">
+        <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-blue-50 text-[#0A4DA2] flex items-center justify-center group-hover:scale-110 transition">
+          <i class="fa-solid fa-magnifying-glass text-3xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-lg text-navy-900 mb-1.5">Évaluation & Conseil</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Obtenez des conseils adaptés.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm border border-slate-200/80 hover:shadow-md hover:border-gold-500/50 transition group">
+        <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-blue-50 text-[#0A4DA2] flex items-center justify-center group-hover:scale-110 transition">
+          <i class="fa-solid fa-shield-halved text-3xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-lg text-navy-900 mb-1.5">Accompagnement</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Nous vous guidons dans vos démarches.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm border border-slate-200/80 hover:shadow-md hover:border-gold-500/50 transition group">
+        <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-blue-50 text-[#0A4DA2] flex items-center justify-center group-hover:scale-110 transition">
+          <i class="fa-solid fa-headset text-3xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-lg text-navy-900 mb-1.5">Assistance Client</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">Une équipe à votre écoute.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== POURQUOI NOUS CHOISIR ==================== -->
+  <section id="apropos" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-4">
+    <div class="hero-bg rounded-3xl p-7 sm:p-10 lg:p-12 text-white shadow-xl relative overflow-hidden">
+      <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+        <div class="lg:col-span-6 space-y-5">
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl">
+            Pourquoi nous <span class="text-gold-500">choisir ?</span>
+          </h2>
+          <ul class="space-y-3.5 text-base sm:text-lg">
+            <li class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center text-xs shrink-0"><i class="fa-solid fa-check font-bold"></i></span>
+              <span>Service fiable et sécurisé</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center text-xs shrink-0"><i class="fa-solid fa-check font-bold"></i></span>
+              <span>Équipe professionnelle</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center text-xs shrink-0"><i class="fa-solid fa-check font-bold"></i></span>
+              <span>Confidentialité garantie</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center text-xs shrink-0"><i class="fa-solid fa-check font-bold"></i></span>
+              <span>Satisfaction client</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="rounded-2xl overflow-hidden border-2 border-white/15 shadow-lg aspect-[16/8]">
+            <img src="https://images.unsplash.com/photo-1621981386829-9b458a2cddde?auto=format&fit=crop&w=900&q=80"
+                 alt="Billets traités par Laboratoire Globoot international"
+                 class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALERIE ==================== -->
+  <section id="galerie" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-center gap-4 mb-10">
+      <span class="h-[2px] w-16 sm:w-28 bg-gradient-to-r from-transparent to-gold-500"></span>
+      <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 text-center">Galerie</h2>
+      <span class="h-[2px] w-16 sm:w-28 bg-gradient-to-l from-transparent to-gold-500"></span>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div onclick="openLightbox('image', 'https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&w=1200&q=80', 'Diagnostic initial des billets tachés')"
+           class="group relative rounded-2xl overflow-hidden shadow-sm border border-slate-200 aspect-[16/10] cursor-pointer bg-navy-900">
+        <img src="https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&w=600&q=80"
+             alt="Diagnostic initial des billets tachés"
+             class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+      </div>
+
+      <div onclick="openLightbox('image', 'https://images.unsplash.com/photo-1554672408-730436b60dde?auto=format&fit=crop&w=1200&q=80', 'Traitement délicat en laboratoire')"
+           class="group relative rounded-2xl overflow-hidden shadow-sm border border-slate-200 aspect-[16/10] cursor-pointer bg-navy-900">
+        <img src="https://images.unsplash.com/photo-1554672408-730436b60dde?auto=format&fit=crop&w=600&q=80"
+             alt="Traitement délicat en laboratoire"
+             class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+      </div>
+
+      <div onclick="openLightbox('youtube', 'https://www.youtube.com/embed/dQw4w9WgXcQ', 'Présentation vidéo Laboratoire Globoot international')"
+           class="group relative rounded-2xl overflow-hidden shadow-sm border border-slate-200 aspect-[16/10] cursor-pointer bg-navy-900">
+        <img src="https://images.unsplash.com/photo-1621981386829-9b458a2cddde?auto=format&fit=crop&w=600&q=80"
+             alt="Vidéo de présentation"
+             class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+        <div class="absolute inset-0 bg-navy-950/35 flex items-center justify-center">
+          <span class="w-12 h-12 rounded-full bg-navy-950/85 border-2 border-white text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition">
+            <i class="fa-solid fa-play ml-0.5"></i>
+          </span>
+        </div>
+      </div>
+
+      <div onclick="openLightbox('image', 'https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80', 'Contrôle qualité final')"
+           class="group relative rounded-2xl overflow-hidden shadow-sm border border-slate-200 aspect-[16/10] cursor-pointer bg-navy-900">
+        <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=600&q=80"
+             alt="Contrôle qualité final"
+             class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ & CONTACTEZ-NOUS ==================== -->
+  <section id="faq" class="pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+
+      <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="w-8 h-8 rounded-full bg-navy-900 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-question"></i></span>
+          <h2 class="font-display font-extrabold text-xl sm:text-2xl text-navy-900">FAQ</h2>
+        </div>
+
+        <div class="divide-y divide-slate-200 border-t border-b border-slate-200">
+          <div class="faq-item py-3.5">
+            <button class="faq-btn w-full flex items-center justify-between text-left font-medium text-navy-900 hover:text-blue-700 transition cursor-pointer">
+              <span>• Que faire lorsqu'un billet est taché ?</span>
+              <i class="fa-solid fa-plus text-sm text-navy-900 transition-transform duration-200"></i>
+            </button>
+            <div class="faq-content hidden pt-2.5 text-sm text-slate-600 leading-relaxed">
+              Évitez les produits abrasifs ou improvisés qui risquent d'abîmer le billet. Contactez Laboratoire Globoot international sur WhatsApp pour un premier échange confidentiel.
+            </div>
+          </div>
+
+          <div class="faq-item py-3.5">
+            <button class="faq-btn w-full flex items-center justify-between text-left font-medium text-navy-900 hover:text-blue-700 transition cursor-pointer">
+              <span>• Peut-on encore utiliser un billet détérioré ?</span>
+              <i class="fa-solid fa-plus text-sm text-navy-900 transition-transform duration-200"></i>
+            </button>
+            <div class="faq-content hidden pt-2.5 text-sm text-slate-600 leading-relaxed">
+              Les billets marqués ou altérés rencontrent souvent des refus. Une prise en charge adaptée permet d'évaluer l'état des coupures et la solution la plus appropriée.
+            </div>
+          </div>
+
+          <div class="faq-item py-3.5">
+            <button class="faq-btn w-full flex items-center justify-between text-left font-medium text-navy-900 hover:text-blue-700 transition cursor-pointer">
+              <span>• Comment demander son remplacement ou nettoyage ?</span>
+              <i class="fa-solid fa-plus text-sm text-navy-900 transition-transform duration-200"></i>
+            </button>
+            <div class="faq-content hidden pt-2.5 text-sm text-slate-600 leading-relaxed">
+              Cliquez sur « Faire une demande » ou « Nous écrire » pour ouvrir directement une conversation WhatsApp avec notre équipe.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="contact" class="lg:col-span-6 bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-200/80 relative flex flex-col sm:flex-row items-center justify-between">
+        <div class="hidden sm:block absolute right-36 top-0 bottom-0 w-24 bg-gradient-to-b from-gold-400 via-gold-500 to-gold-600 -skew-x-12 opacity-90"></div>
+
+        <div class="p-6 sm:p-8 z-10 space-y-4 max-w-sm">
+          <div class="flex items-center gap-3">
+            <span class="w-8 h-8 rounded-full bg-navy-900 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-envelope"></i></span>
+            <h2 class="font-display font-extrabold text-xl sm:text-2xl text-navy-900">Contactez-nous</h2>
+          </div>
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+            Une question ? Une demande ?<br />
+            Nous sommes là pour vous aider.
+          </p>
+          <button onclick="openWhatsappModal()"
+                  class="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-500 hover:to-gold-600 text-navy-950 font-display font-bold text-sm shadow-md cursor-pointer transition">
+            Nous écrire
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="relative z-10 w-full sm:w-52 h-56 sm:h-full self-end flex items-end justify-center bg-gradient-to-t from-slate-100 to-transparent sm:bg-none">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=500&q=80"
+               alt="Conseillère clientèle Laboratoire Globoot international"
+               class="h-56 sm:h-64 w-auto object-cover object-top" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-navy-950 text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col lg:flex-row items-center justify-between gap-6">
+
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 shrink-0 rounded-lg bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-500">
+          <i class="fa-solid fa-landmark text-xl"></i>
+        </div>
+        <div>
+          <div class="font-display font-extrabold text-base leading-tight">
+            Laboratoire <span class="text-gold-500">Globoot</span> international
+          </div>
+          <p class="text-[11px] text-slate-400 mt-0.5">Nettoyer • Restaurer • Sécuriser</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="#" data-social="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-[#25D366] hover:scale-110 flex items-center justify-center text-white transition"><i class="fa-brands fa-whatsapp text-lg"></i></a>
+        <a href="#" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook" class="w-9 h-9 rounded-full bg-[#1877F2] hover:scale-110 flex items-center justify-center text-white transition"><i class="fa-brands fa-facebook-f text-base"></i></a>
+        <a href="#" data-social="youtube" target="_blank" rel="noopener" aria-label="YouTube" class="w-9 h-9 rounded-full bg-[#FF0000] hover:scale-110 flex items-center justify-center text-white transition"><i class="fa-brands fa-youtube text-base"></i></a>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs sm:text-sm text-slate-300">
+        <a href="#accueil" class="hover:text-gold-400 transition">Accueil</a>
+        <span class="text-white/20">|</span>
+        <a href="#apropos" class="hover:text-gold-400 transition">À propos</a>
+        <span class="text-white/20">|</span>
+        <a href="#services" class="hover:text-gold-400 transition">Nos services</a>
+        <span class="text-white/20">|</span>
+        <a href="#galerie" class="hover:text-gold-400 transition">Galerie</a>
+        <span class="text-white/20">|</span>
+        <a href="#faq" class="hover:text-gold-400 transition">FAQ</a>
+        <span class="text-white/20">|</span>
+        <a href="#contact" class="hover:text-gold-400 transition">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <p class="text-xs text-slate-400">© 2026 Laboratoire Globoot international. Tous droits réservés.</p>
+        <a href="#accueil" aria-label="Retour en haut" class="w-9 h-9 rounded-full border border-white/25 hover:border-gold-500 hover:text-gold-500 flex items-center justify-center text-sm transition">
+          <i class="fa-solid fa-chevron-up"></i>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==================== MODALE WHATSAPP ==================== -->
+  <div id="whatsapp-modal" class="fixed inset-0 z-50 hidden bg-navy-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl relative">
+      <button onclick="closeWhatsappModal()" aria-label="Fermer" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-11 h-11 rounded-full bg-[#25D366]/15 text-[#25D366] flex items-center justify-center text-2xl">
+          <i class="fa-brands fa-whatsapp"></i>
+        </div>
+        <div>
+          <h3 class="font-display font-bold text-xl text-navy-900">Demande via WhatsApp</h3>
+          <p class="text-xs text-slate-500">Laboratoire Globoot international</p>
+        </div>
+      </div>
+
+      <form id="wa-form" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-1">Votre nom</label>
+          <input type="text" id="wa-name" required placeholder="Votre nom complet" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy-900 focus:outline-none text-sm" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-1">Service souhaité</label>
+          <select id="wa-service" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy-900 focus:outline-none text-sm bg-white">
+            <option value="Nettoyage Professionnel">Nettoyage Professionnel</option>
+            <option value="Évaluation & Conseil">Évaluation & Conseil</option>
+            <option value="Accompagnement">Accompagnement</option>
+            <option value="Assistance Client">Assistance Client</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-1">Détails de la demande</label>
+          <textarea id="wa-message" rows="3" required placeholder="Décrivez brièvement votre besoin..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-navy-900 focus:outline-none text-sm"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-full bg-[#25D366] hover:brightness-105 text-white font-display font-bold text-sm shadow-lg flex items-center justify-center gap-2 cursor-pointer transition">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          Envoyer sur WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== LIGHTBOX ==================== -->
+  <div id="lightbox" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-navy-950/90 backdrop-blur-sm flex items-center justify-center p-4">
+    <div onclick="event.stopPropagation()" class="max-w-3xl w-full bg-navy-900 rounded-2xl overflow-hidden border border-white/15 shadow-2xl">
+      <div class="flex items-center justify-between px-5 py-3 border-b border-white/10 text-white">
+        <p id="lightbox-caption" class="text-sm font-medium"></p>
+        <button onclick="closeLightbox()" class="text-slate-300 hover:text-white cursor-pointer"><i class="fa-solid fa-xmark text-xl"></i></button>
+      </div>
+      <div id="lightbox-body" class="bg-black flex items-center justify-center"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
