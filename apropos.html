@@ -54,14 +54,16 @@
 </head>
 <body id="top" class="antialiased selection:bg-gold-500 selection:text-navy-950">
 
-  <!-- ==================== HEADER ==================== -->
+<!-- ==================== HEADER ==================== -->
   <header class="sticky top-0 z-40 bg-navy-950/95 backdrop-blur-md border-b border-white/10 text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
 
-      <!-- Marque -->
-      <a href="index.html" class="flex items-center gap-3 group min-w-0">
-        <div class="w-11 h-11 shrink-0 rounded-lg bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-500 group-hover:scale-105 transition">
-          <i class="fa-solid fa-landmark text-2xl"></i>
+      <!-- Logo LGI + Textes conservés -->
+      <a href="./index.html" class="flex items-center gap-3 group min-w-0">
+        <div class="w-12 h-11 shrink-0 rounded-lg bg-black border border-gold-500/30 flex items-center justify-center overflow-hidden p-1 group-hover:scale-105 transition">
+          <img src="./assets/images/logo.jpeg"
+               alt="Logo LGI - Laboratoire Globoot international"
+               class="w-full h-full object-contain" />
         </div>
         <div class="truncate">
           <div class="font-display font-extrabold text-base sm:text-lg tracking-tight leading-tight truncate">
@@ -71,51 +73,30 @@
         </div>
       </a>
 
-      <!-- Navigation Desktop (À propos est actif) -->
+      <!-- Navigation Desktop -->
       <nav class="hidden lg:flex items-center gap-1 border-l border-white/15 pl-6 shrink-0">
-        <a href="index.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Accueil</a>
-        <a href="apropos.html" class="px-3.5 py-2 rounded-lg text-sm font-semibold bg-gold-500 text-navy-950 transition">À propos</a>
-        <a href="services.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Nos services</a>
-        <a href="index.html#galerie" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Galerie</a>
-        <a href="index.html#faq" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">FAQ</a>
-        <a href="index.html#contact" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Contact</a>
+        <a href="./index.html" class="px-3.5 py-2 rounded-lg text-sm font-semibold bg-gold-500 text-navy-950 transition">Accueil</a>
+        <a href="./apropos.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">À propos</a>
+        <a href="./services.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Nos services</a>
+        <a href="./index.html#galerie" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Galerie</a>
+        <a href="./index.html#faq" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">FAQ</a>
+        <a href="./index.html#contact" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Contact</a>
       </nav>
 
-      <!-- Réseaux sociaux Desktop -->
-      <div class="hidden md:flex items-center gap-2.5 shrink-0">
-        <a href="#" data-social="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp"
-           class="w-9 h-9 rounded-full bg-[#25D366] hover:brightness-110 flex items-center justify-center text-white shadow-md transition">
-          <i class="fa-brands fa-whatsapp text-lg"></i>
-        </a>
-        <a href="#" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook"
-           class="w-9 h-9 rounded-full bg-[#1877F2] hover:brightness-110 flex items-center justify-center text-white shadow-md transition">
-          <i class="fa-brands fa-facebook-f text-base"></i>
-        </a>
-        <a href="#" data-social="youtube" target="_blank" rel="noopener" aria-label="YouTube"
-           class="w-9 h-9 rounded-full bg-[#FF0000] hover:brightness-110 flex items-center justify-center text-white shadow-md transition">
-          <i class="fa-brands fa-youtube text-base"></i>
-        </a>
-      </div>
-
       <!-- Bouton Menu Mobile -->
-      <button id="mobile-menu-btn" aria-label="Ouvrir le menu" class="lg:hidden p-2 rounded-lg text-white hover:bg-white/10 transition shrink-0">
+      <button id="mobile-menu-btn" type="button" aria-label="Ouvrir le menu" class="lg:hidden p-2 rounded-lg text-white hover:bg-white/10 transition shrink-0 cursor-pointer">
         <i class="fa-solid fa-bars text-2xl"></i>
       </button>
     </div>
 
     <!-- Menu Mobile -->
     <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-t border-white/10 px-4 pt-3 pb-6 space-y-2">
-      <a href="index.html" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Accueil</a>
-      <a href="apropos.html" class="mobile-link block px-4 py-2.5 rounded-lg bg-gold-500 text-navy-950 font-semibold">À propos</a>
-      <a href="services.html" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Nos services</a>
-      <a href="index.html#galerie" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Galerie</a>
-      <a href="index.html#faq" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">FAQ</a>
-      <a href="index.html#contact" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Contact</a>
-      <div class="flex items-center gap-4 pt-3 px-4 border-t border-white/10">
-        <a href="#" data-social="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-[#25D366] flex items-center justify-center text-white"><i class="fa-brands fa-whatsapp text-xl"></i></a>
-        <a href="#" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook" class="w-10 h-10 rounded-full bg-[#1877F2] flex items-center justify-center text-white"><i class="fa-brands fa-facebook-f text-lg"></i></a>
-        <a href="#" data-social="youtube" target="_blank" rel="noopener" aria-label="YouTube" class="w-10 h-10 rounded-full bg-[#FF0000] flex items-center justify-center text-white"><i class="fa-brands fa-youtube text-lg"></i></a>
-      </div>
+      <a href="./index.html" class="mobile-link block px-4 py-2.5 rounded-lg bg-gold-500 text-navy-950 font-semibold">Accueil</a>
+      <a href="./apropos.html" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">À propos</a>
+      <a href="./services.html" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Nos services</a>
+      <a href="./index.html#galerie" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Galerie</a>
+      <a href="./index.html#faq" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">FAQ</a>
+      <a href="./index.html#contact" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Contact</a>
     </div>
   </header>
 
@@ -305,13 +286,16 @@
     </div>
   </section>
 
-  <!-- ==================== FOOTER ==================== -->
+<!-- ==================== FOOTER ==================== -->
   <footer class="bg-navy-950 text-white border-t border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col lg:flex-row items-center justify-between gap-6">
 
+      <!-- Logo LGI + Textes conservés -->
       <div class="flex items-center gap-3">
-        <div class="w-10 h-10 shrink-0 rounded-lg bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-500">
-          <i class="fa-solid fa-landmark text-xl"></i>
+        <div class="w-11 h-10 shrink-0 rounded-lg bg-black border border-gold-500/30 flex items-center justify-center overflow-hidden p-1">
+          <img src="./assets/images/logo.jpeg"
+               alt="Logo LGI - Laboratoire Globoot international"
+               class="w-full h-full object-contain" />
         </div>
         <div>
           <div class="font-display font-extrabold text-base leading-tight">
@@ -321,29 +305,42 @@
         </div>
       </div>
 
+      <!-- Réseaux & Contact : WhatsApp, Facebook, Gmail -->
       <div class="flex items-center gap-3">
-        <a href="#" data-social="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-[#25D366] hover:scale-110 flex items-center justify-center text-white transition"><i class="fa-brands fa-whatsapp text-lg"></i></a>
-        <a href="#" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook" class="w-9 h-9 rounded-full bg-[#1877F2] hover:scale-110 flex items-center justify-center text-white transition"><i class="fa-brands fa-facebook-f text-base"></i></a>
-        <a href="#" data-social="youtube" target="_blank" rel="noopener" aria-label="YouTube" class="w-9 h-9 rounded-full bg-[#FF0000] hover:scale-110 flex items-center justify-center text-white transition"><i class="fa-brands fa-youtube text-base"></i></a>
+        <a href="#" data-social="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp"
+           class="w-9 h-9 rounded-full bg-[#25D366] hover:scale-110 flex items-center justify-center text-white transition">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+        </a>
+        <a href="#" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook"
+           class="w-9 h-9 rounded-full bg-[#1877F2] hover:scale-110 flex items-center justify-center text-white transition">
+          <i class="fa-brands fa-facebook-f text-base"></i>
+        </a>
+        <a href="#" data-social="gmail" aria-label="Envoyer un e-mail via Gmail"
+           class="w-9 h-9 rounded-full bg-[#EA4335] hover:scale-110 flex items-center justify-center text-white transition">
+          <i class="fa-solid fa-envelope text-base"></i>
+        </a>
       </div>
 
+      <!-- Liens rapides -->
       <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs sm:text-sm text-slate-300">
-        <a href="index.html" class="hover:text-gold-400 transition">Accueil</a>
+        <a href="./index.html" class="hover:text-gold-400 transition">Accueil</a>
         <span class="text-white/20">|</span>
-        <a href="apropos.html" class="text-gold-400 font-semibold transition">À propos</a>
+        <a href="./apropos.html" class="hover:text-gold-400 transition">À propos</a>
         <span class="text-white/20">|</span>
-        <a href="index.html#services" class="hover:text-gold-400 transition">Nos services</a>
+        <a href="./services.html" class="hover:text-gold-400 transition">Nos services</a>
         <span class="text-white/20">|</span>
-        <a href="index.html#galerie" class="hover:text-gold-400 transition">Galerie</a>
+        <a href="./index.html#galerie" class="hover:text-gold-400 transition">Galerie</a>
         <span class="text-white/20">|</span>
-        <a href="index.html#faq" class="hover:text-gold-400 transition">FAQ</a>
+        <a href="./index.html#faq" class="hover:text-gold-400 transition">FAQ</a>
         <span class="text-white/20">|</span>
-        <a href="index.html#contact" class="hover:text-gold-400 transition">Contact</a>
+        <a href="./index.html#contact" class="hover:text-gold-400 transition">Contact</a>
       </div>
 
+      <!-- Copyright & Retour en haut -->
       <div class="flex items-center gap-4">
         <p class="text-xs text-slate-400">© 2026 Laboratoire Globoot international. Tous droits réservés.</p>
-        <a href="#top" aria-label="Retour en haut" class="w-9 h-9 rounded-full border border-white/25 hover:border-gold-500 hover:text-gold-500 flex items-center justify-center text-sm transition">
+        <a href="#accueil" aria-label="Retour en haut"
+           class="w-9 h-9 rounded-full border border-white/25 hover:border-gold-500 hover:text-gold-500 flex items-center justify-center text-sm transition">
           <i class="fa-solid fa-chevron-up"></i>
         </a>
       </div>
