@@ -50,6 +50,28 @@
     .hero-bg {
       background: radial-gradient(circle at 20% 30%, #123973 0%, #081D3D 55%, #041024 100%);
     }
+
+    @layer utilities {
+      .scroll-item {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+      }
+
+      .scroll-item.is-shown {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .scroll-item,
+        .scroll-item.is-shown {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+      }
+    }
   </style>
 </head>
 <body id="top" class="antialiased selection:bg-gold-500 selection:text-navy-950">
@@ -75,12 +97,11 @@
 
       <!-- Navigation Desktop -->
       <nav class="hidden lg:flex items-center gap-1 border-l border-white/15 pl-6 shrink-0">
-        <a href="./index.html" class="px-3.5 py-2 rounded-lg text-sm font-semibold bg-gold-500 text-navy-950 transition">Accueil</a>
-        <a href="./apropos.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">À propos</a>
+        <a href="./index.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Accueil</a>
+        <a href="./apropos.html" class="px-3.5 py-2 rounded-lg text-sm font-semibold bg-gold-500 text-navy-950 transition">À propos</a>
         <a href="./services.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Nos services</a>
         <a href="./index.html#galerie" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Galerie</a>
-        <a href="./index.html#faq" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">FAQ</a>
-        <a href="./index.html#contact" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Contact</a>
+        <a href="./contact.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-gold-400 transition">Contact</a>
       </nav>
 
       <!-- Bouton Menu Mobile -->
@@ -91,12 +112,11 @@
 
     <!-- Menu Mobile -->
     <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-t border-white/10 px-4 pt-3 pb-6 space-y-2">
-      <a href="./index.html" class="mobile-link block px-4 py-2.5 rounded-lg bg-gold-500 text-navy-950 font-semibold">Accueil</a>
-      <a href="./apropos.html" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">À propos</a>
+      <a href="./index.html" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Accueil</a>
+      <a href="./apropos.html" class="mobile-link block px-4 py-2.5 rounded-lg bg-gold-500 text-navy-950 font-semibold">À propos</a>
       <a href="./services.html" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Nos services</a>
       <a href="./index.html#galerie" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Galerie</a>
-      <a href="./index.html#faq" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">FAQ</a>
-      <a href="./index.html#contact" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Contact</a>
+      <a href="./contact.html" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5">Contact</a>
     </div>
   </header>
 
@@ -395,5 +415,66 @@
   </div>
 
   <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const scope = document.body;
+      if (!scope) return;
+
+      const contentSelector = [
+        "h1", "h2", "h3", "h4",
+        "p", "li", "label",
+        "span", "a", "button",
+        "input", "select", "textarea",
+        "img", "video", "blockquote", "footer"
+      ].join(", ");
+
+      const candidates = Array.from(scope.querySelectorAll(contentSelector)).filter((el) => {
+        if (el.closest("header") || el.closest("#whatsapp-modal")) return false;
+        if (el.parentElement?.closest(".scroll-item")) return false;
+        if (el.closest(".hidden") || el.classList.contains("sr-only")) return false;
+        if (el.tagName === "SPAN" && !el.textContent.trim() && !el.children.length) return false;
+        return true;
+      });
+
+      if (!candidates.length) return;
+
+      candidates.forEach((el) => el.classList.add("scroll-item"));
+
+      if (!("IntersectionObserver" in window)) {
+        candidates.forEach((el) => el.classList.add("is-shown"));
+        return;
+      }
+
+      const observer = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-shown");
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.05, rootMargin: "0px 0px -15px 0px" }
+      );
+
+      candidates.forEach((el) => observer.observe(el));
+
+      const checkVisible = () => {
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        candidates.forEach((el) => {
+          if (el.classList.contains("is-shown")) return;
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh * 0.96 && rect.bottom > 0) {
+            el.classList.add("is-shown");
+            observer.unobserve(el);
+          }
+        });
+      };
+
+      checkVisible();
+      window.addEventListener("scroll", checkVisible, { passive: true });
+      window.addEventListener("resize", checkVisible, { passive: true });
+    });
+  </script>
 </body>
 </html>

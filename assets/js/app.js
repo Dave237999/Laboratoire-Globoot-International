@@ -210,3 +210,48 @@ function closeLightbox() {
   if (lb) lb.classList.add("hidden");
   if (body) body.innerHTML = "";
 }
+
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  const items = Array.from(
+    document.querySelectorAll("main section:not(:first-of-type), main article, .gallery-card, #faq details")
+  ).filter((el) => !el.parentElement?.closest(".scroll-item"));
+
+  if (!items.length) return;
+
+  items.forEach((el) => el.classList.add("scroll-item"));
+
+  if (!("IntersectionObserver" in window)) {
+    items.forEach((el) => el.classList.add("is-shown"));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-shown");
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+  );
+
+  items.forEach((el) => observer.observe(el));
+
+  const checkVisible = () => {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    items.forEach((el) => {
+      if (el.classList.contains("is-shown")) return;
+      if (el.getBoundingClientRect().top < vh * 0.92) {
+        el.classList.add("is-shown");
+        observer.unobserve(el);
+      }
+    });
+  };
+
+  checkVisible();
+  window.addEventListener("scroll", checkVisible, { passive: true });
+});
