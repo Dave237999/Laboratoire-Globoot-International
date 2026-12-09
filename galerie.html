@@ -126,7 +126,7 @@
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3 relative z-10">
         <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/15 text-gold-400 text-xs font-semibold uppercase tracking-wider">
           <i class="fa-solid fa-photo-film"></i>
-          Photos & Vidéos locales
+          Photos &amp; Vidéos locales
         </span>
         <h1 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight">
           Notre <span class="text-gold-500">Galerie</span>
@@ -271,7 +271,7 @@
           </div>
         </article>
 
-        <!-- Vidéo locale 1 (remplace ./assets/videos/demo1.mp4 par ton fichier vidéo local) -->
+        <!-- Vidéo locale 1 -->
         <article data-type="video" class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/80 flex flex-col">
           <div class="relative aspect-video w-full bg-navy-950 overflow-hidden">
             <video src="./assets/videos/argent.mp4"
@@ -496,29 +496,6 @@
         });
       });
 
-      const videos = document.querySelectorAll("#gallery-grid video");
-      if (videos.length && "IntersectionObserver" in window) {
-        const observer = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              const video = entry.target;
-              const card = video.closest(".gallery-card");
-              if (card && card.classList.contains("hidden")) {
-                video.pause();
-                return;
-              }
-              if (entry.isIntersecting && entry.intersectionRatio >= 0.5) {
-                video.play().catch(() => {});
-              } else {
-                video.pause();
-              }
-            });
-          },
-          { threshold: [0, 0.5] }
-        );
-        videos.forEach((video) => observer.observe(video));
-      }
-
       const scope = document.body;
       if (!scope) return;
 
@@ -586,7 +563,7 @@
 
       if (cap) cap.textContent = caption || "";
       body.innerHTML = type === "video"
-        ? `<video src="${src}" controls autoplay class="max-h-[75vh] w-auto max-w-full rounded-lg"></video>`
+        ? `<video src="${src}" controls preload="metadata" class="max-h-[75vh] w-auto max-w-full rounded-lg"></video>`
         : `<img src="${src}" alt="${caption || ""}" class="max-h-[75vh] w-auto max-w-full object-contain rounded-lg" />`;
       lb.classList.remove("hidden");
     }
@@ -594,6 +571,8 @@
     function closeLocalMedia() {
       const lb = document.getElementById("local-lightbox");
       const body = document.getElementById("local-lightbox-body");
+      const vid = body?.querySelector("video");
+      if (vid) vid.pause();
       if (body) body.innerHTML = "";
       if (lb) lb.classList.add("hidden");
     }
