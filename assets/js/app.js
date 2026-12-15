@@ -1,7 +1,8 @@
 const CONFIG = {
   whatsappNumber: "213562634431", // Remplacer par ton numéro WhatsApp (indicatif + numéro, sans '+')
   defaultWhatsappText: "Bonjour Laboratoire Globoot international, je souhaite obtenir des informations sur vos services.",
-  facebookUrl: "https://www.facebook.com/TON_COMPTE_OU_PAGE",
+  facebookUrl: "https://web.facebook.com/profile.php?id=61597707110284",
+  instagramUrl: "https://www.instagram.com/laboratoire_globoot_inter99/", // Remplacer par le lien exact de ton compte Instagram
   gmailAddress: "globootinter@gmail.com", // Remplacer par ton adresse Gmail
   gmailSubject: "Demande d'information — Laboratoire Globoot international",
   gmailBody: "Bonjour Laboratoire Globoot international, je souhaite obtenir des informations concernant vos services et produits."
@@ -17,12 +18,15 @@ function getGmailComposeUrl() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. Liens sociaux (Footer : WhatsApp, Facebook, Gmail)
+  // 1. Liens sociaux (Footer : WhatsApp, Facebook, Instagram, Gmail)
   document.querySelectorAll('[data-social="whatsapp"]').forEach((el) => {
     el.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(CONFIG.defaultWhatsappText)}`;
   });
   document.querySelectorAll('[data-social="facebook"]').forEach((el) => {
     el.href = CONFIG.facebookUrl;
+  });
+  document.querySelectorAll('[data-social="instagram"]').forEach((el) => {
+    el.href = CONFIG.instagramUrl;
   });
   document.querySelectorAll('[data-social="gmail"]').forEach((el) => {
     el.href = getGmailComposeUrl();
@@ -210,8 +214,6 @@ function closeLightbox() {
   if (lb) lb.classList.add("hidden");
   if (body) body.innerHTML = "";
 }
-
-
 
 document.addEventListener("DOMContentLoaded", () => {
   const items = Array.from(
